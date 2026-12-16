@@ -1,3 +1,4 @@
+[forca-total-pwa.zip](https://github.com/user-attachments/files/36431599/forca-total-pwa.zip)
 [FORÇA TOTAL – Seu Personal Trainer Inteligente.html](https://github.com/user-attachments/files/36430745/FORCA.TOTAL.Seu.Personal.Trainer.Inteligente.html)
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
